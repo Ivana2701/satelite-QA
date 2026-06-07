@@ -1,0 +1,411 @@
+{
+  "session_info": {
+    "operator": "Mock Dry-Run",
+    "clean_room_id": "N/A",
+    "session_id": "20260606_153039",
+    "firmware_version": "4.1",
+    "connection_type": "mock",
+    "suites": "obc, conops, telemetry, beacons, integration"
+  },
+  "start_time": "2026-06-06T15:30:39.651329",
+  "end_time": "2026-06-06T15:30:39.653167",
+  "summary": {
+    "total": 39,
+    "passed": 0,
+    "failed": 1,
+    "errors": 38,
+    "skipped": 0
+  },
+  "results": [
+    {
+      "test_id": "TC-OBC-001",
+      "name": "OBC Uptime Verification",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 1.5735626220703125e-05,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651637"
+    },
+    {
+      "test_id": "TC-OBC-002",
+      "name": "Uptime Monotonicity Check",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 9.059906005859375e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651674"
+    },
+    {
+      "test_id": "TC-OBC-003",
+      "name": "Reset Counters Read",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.7220458984375e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651703"
+    },
+    {
+      "test_id": "TC-OBC-004",
+      "name": "Clear All Reset Counters",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.76837158203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651730"
+    },
+    {
+      "test_id": "TC-OBC-005",
+      "name": "GPO Ports Read",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 7.3909759521484375e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651759"
+    },
+    {
+      "test_id": "TC-OBC-006",
+      "name": "GPO Port Set and Verify",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.76837158203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651784"
+    },
+    {
+      "test_id": "TC-OBC-007",
+      "name": "I2C Pull-Ups State Read",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.0994415283203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651808"
+    },
+    {
+      "test_id": "TC-OBC-008",
+      "name": "I2C Pull-Ups Set and Verify",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.0531158447265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651832"
+    },
+    {
+      "test_id": "TC-OBC-009",
+      "name": "MAC Address Read",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.0531158447265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651856"
+    },
+    {
+      "test_id": "TC-OBC-010",
+      "name": "No Fault Counters After Boot",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.86102294921875e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651879"
+    },
+    {
+      "test_id": "TC-CONOPS-001",
+      "name": "Read Current Operational Mode",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 6.9141387939453125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651954"
+    },
+    {
+      "test_id": "TC-CONOPS-002",
+      "name": "Transition Safe -> Idle",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.9604644775390625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.651980"
+    },
+    {
+      "test_id": "TC-CONOPS-003",
+      "name": "Mission Mode Timeout Auto-Return",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.0531158447265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652004"
+    },
+    {
+      "test_id": "TC-CONOPS-004",
+      "name": "Mission Mode Manual Exit",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.814697265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652028"
+    },
+    {
+      "test_id": "TC-CONOPS-005",
+      "name": "Read All Threshold Values",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.814697265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652052"
+    },
+    {
+      "test_id": "TC-CONOPS-006",
+      "name": "Set and Verify VBATT_SAFE Threshold",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.0067901611328125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652081"
+    },
+    {
+      "test_id": "TC-CONOPS-007",
+      "name": "Read Default Control Modes",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.814697265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652106"
+    },
+    {
+      "test_id": "TC-CONOPS-008",
+      "name": "Force Allow Payloads Flag",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.0994415283203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652129"
+    },
+    {
+      "test_id": "TC-CONOPS-009",
+      "name": "ConOps Reset Event",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.0994415283203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652152"
+    },
+    {
+      "test_id": "TC-CONOPS-010",
+      "name": "Invalid Transition Handling",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.291534423828125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652175"
+    },
+    {
+      "test_id": "TC-TLM-001",
+      "name": "Read Telemetry General Config",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 7.152557373046875e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652250"
+    },
+    {
+      "test_id": "TC-TLM-002",
+      "name": "Start and Stop Telemetry",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.9604644775390625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652274"
+    },
+    {
+      "test_id": "TC-TLM-003",
+      "name": "Telemetry Auto-Stop Hold Time",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.814697265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652298"
+    },
+    {
+      "test_id": "TC-TLM-004",
+      "name": "Message Collection Verification",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.0067901611328125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652320"
+    },
+    {
+      "test_id": "TC-TLM-005",
+      "name": "Active Preset Get/Set",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.245208740234375e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652342"
+    },
+    {
+      "test_id": "TC-TLM-006",
+      "name": "File Sink Configuration Read",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.0994415283203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652364"
+    },
+    {
+      "test_id": "TC-TLM-007",
+      "name": "No Discarded Messages",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.0531158447265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652386"
+    },
+    {
+      "test_id": "TC-BCN-001",
+      "name": "Read Beacon General Config",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.0067901611328125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652444"
+    },
+    {
+      "test_id": "TC-BCN-002",
+      "name": "Set Beacon Configuration",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.814697265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652468"
+    },
+    {
+      "test_id": "TC-BCN-003",
+      "name": "Active Preset Read",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.814697265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652490"
+    },
+    {
+      "test_id": "TC-BCN-004",
+      "name": "Set Active Preset",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.0994415283203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652510"
+    },
+    {
+      "test_id": "TC-BCN-005",
+      "name": "Restore Active Preset",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.0531158447265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652535"
+    },
+    {
+      "test_id": "TC-BCN-006",
+      "name": "Beacon Enable/Disable Cycle",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.0994415283203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652556"
+    },
+    {
+      "test_id": "TC-INT-001",
+      "name": "Full Boot Sequence Verification",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.0994415283203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652611"
+    },
+    {
+      "test_id": "TC-INT-002",
+      "name": "Mode Transition with Telemetry Active",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.0531158447265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652632"
+    },
+    {
+      "test_id": "TC-INT-003",
+      "name": "GPO NVM State Logging (Pre-Reset)",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.0994415283203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652652"
+    },
+    {
+      "test_id": "TC-INT-004",
+      "name": "Preset Consistency Check",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.86102294921875e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652671"
+    },
+    {
+      "test_id": "TC-INT-005",
+      "name": "Threshold Values Coherence",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.814697265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:30:39.652691"
+    },
+    {
+      "test_id": "TC-INT-006",
+      "name": "Communication Stress Test",
+      "status": "FAIL",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.000225067138671875,
+      "details": "20 errors in 20 rapid commands",
+      "timestamp": "2026-06-06T15:30:39.652934"
+    }
+  ]
+}

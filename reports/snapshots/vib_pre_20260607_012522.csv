@@ -1,0 +1,2 @@
+timestamp,label,uptime,por_count,wwd_count,iwd_count,lpr_count,rst_pin_count,bor_count,hard_fault_count,mem_fault_count,bus_fault_count,usage_fault_count,gpo_1_nvm,gpo_1_active,gpo_2_nvm,gpo_2_active,gpo_3_nvm,gpo_3_active,gpo_5_nvm,gpo_5_active,gpo_4_6_nvm,gpo_4_6_active,gpo_7_nvm,gpo_7_active,gpo_8_nvm,gpo_8_active,i2c_sys_4k7,i2c_sys_10k,i2c_pld_4k7,i2c_pld_10k
+2026-06-07T01:25:22.049645,pre-vibration,30,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0

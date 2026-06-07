@@ -1,0 +1,281 @@
+{
+  "session_info": {
+    "operator": "Mock Dry-Run",
+    "clean_room_id": "",
+    "session_id": "20260606_154217",
+    "firmware_version": "4.1",
+    "connection_type": "mock",
+    "suites": "obc, conops, beacons"
+  },
+  "start_time": "2026-06-06T15:42:17.677313",
+  "end_time": "2026-06-06T15:42:44.735007",
+  "summary": {
+    "total": 26,
+    "passed": 25,
+    "failed": 1,
+    "errors": 0,
+    "skipped": 0
+  },
+  "results": [
+    {
+      "test_id": "TC-OBC-001",
+      "name": "OBC Uptime Verification",
+      "status": "FAIL",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.814697265625e-05,
+      "details": "Expected > 0, got 0. Uptime must be > 0 after boot",
+      "timestamp": "2026-06-06T15:42:17.677637"
+    },
+    {
+      "test_id": "TC-OBC-002",
+      "name": "Uptime Monotonicity Check",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.001154899597168,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:20.678853"
+    },
+    {
+      "test_id": "TC-OBC-003",
+      "name": "Reset Counters Read",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.00010824203491210938,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:20.679233"
+    },
+    {
+      "test_id": "TC-OBC-004",
+      "name": "Clear All Reset Counters",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 6.914138793945312e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:20.679355"
+    },
+    {
+      "test_id": "TC-OBC-005",
+      "name": "GPO Ports Read",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 6.699562072753906e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:20.679469"
+    },
+    {
+      "test_id": "TC-OBC-006",
+      "name": "GPO Port Set and Verify",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.0001628398895263672,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:20.679678"
+    },
+    {
+      "test_id": "TC-OBC-007",
+      "name": "I2C Pull-Ups State Read",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 6.723403930664062e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:20.679799"
+    },
+    {
+      "test_id": "TC-OBC-008",
+      "name": "I2C Pull-Ups Set and Verify",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 6.198883056640625e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:20.679900"
+    },
+    {
+      "test_id": "TC-OBC-009",
+      "name": "MAC Address Read",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.886222839355469e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:20.679976"
+    },
+    {
+      "test_id": "TC-OBC-010",
+      "name": "No Fault Counters After Boot",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.7894973754882812e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:20.680040"
+    },
+    {
+      "test_id": "TC-CONOPS-001",
+      "name": "Read Current Operational Mode",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 7.915496826171875e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:20.680270"
+    },
+    {
+      "test_id": "TC-CONOPS-002",
+      "name": "Transition Safe -> Idle",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.0094759464263916,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:23.689793"
+    },
+    {
+      "test_id": "TC-CONOPS-003",
+      "name": "Mission Mode Timeout Auto-Return",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 11.018830060958862,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:34.708959"
+    },
+    {
+      "test_id": "TC-CONOPS-004",
+      "name": "Mission Mode Manual Exit",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 6.015062093734741,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:40.724409"
+    },
+    {
+      "test_id": "TC-CONOPS-005",
+      "name": "Read All Threshold Values",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.0002300739288330078,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:40.724944"
+    },
+    {
+      "test_id": "TC-CONOPS-006",
+      "name": "Set and Verify VBATT_SAFE Threshold",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.00011205673217773438,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:40.725111"
+    },
+    {
+      "test_id": "TC-CONOPS-007",
+      "name": "Read Default Control Modes",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.00014400482177734375,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:40.725310"
+    },
+    {
+      "test_id": "TC-CONOPS-008",
+      "name": "Force Allow Payloads Flag",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 7.390975952148438e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:40.725424"
+    },
+    {
+      "test_id": "TC-CONOPS-009",
+      "name": "ConOps Reset Event",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.0021040439605713,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:42.727578"
+    },
+    {
+      "test_id": "TC-CONOPS-010",
+      "name": "Invalid Transition Handling",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.0038902759552,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:44.731659"
+    },
+    {
+      "test_id": "TC-BCN-001",
+      "name": "Read Beacon General Config",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.00020503997802734375,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:44.732306"
+    },
+    {
+      "test_id": "TC-BCN-002",
+      "name": "Set Beacon Configuration",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.00013113021850585938,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:44.732483"
+    },
+    {
+      "test_id": "TC-BCN-003",
+      "name": "Active Preset Read",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.2928924560546875e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:44.732601"
+    },
+    {
+      "test_id": "TC-BCN-004",
+      "name": "Set Active Preset",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 7.200241088867188e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:44.732713"
+    },
+    {
+      "test_id": "TC-BCN-005",
+      "name": "Restore Active Preset",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 1.811981201171875e-05,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:44.732786"
+    },
+    {
+      "test_id": "TC-BCN-006",
+      "name": "Beacon Enable/Disable Cycle",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.00010800361633300781,
+      "details": "",
+      "timestamp": "2026-06-06T15:42:44.732930"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "session_info": {
+    "operator": "",
+    "clean_room_id": "",
+    "session_id": "20260606_152724",
+    "firmware_version": "4.1",
+    "connection_type": "mock",
+    "suites": "obc"
+  },
+  "start_time": "2026-06-06T15:27:24.135952",
+  "end_time": "2026-06-06T15:27:24.136599",
+  "summary": {
+    "total": 10,
+    "passed": 0,
+    "failed": 0,
+    "errors": 10,
+    "skipped": 0
+  },
+  "results": [
+    {
+      "test_id": "TC-OBC-001",
+      "name": "OBC Uptime Verification",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 1.6927719116210938e-05,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:27:24.136183"
+    },
+    {
+      "test_id": "TC-OBC-002",
+      "name": "Uptime Monotonicity Check",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 7.867813110351562e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:27:24.136217"
+    },
+    {
+      "test_id": "TC-OBC-003",
+      "name": "Reset Counters Read",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.0067901611328125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:27:24.136243"
+    },
+    {
+      "test_id": "TC-OBC-004",
+      "name": "Clear All Reset Counters",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.9604644775390625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:27:24.136267"
+    },
+    {
+      "test_id": "TC-OBC-005",
+      "name": "GPO Ports Read",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.0067901611328125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:27:24.136289"
+    },
+    {
+      "test_id": "TC-OBC-006",
+      "name": "GPO Port Set and Verify",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.0531158447265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:27:24.136313"
+    },
+    {
+      "test_id": "TC-OBC-007",
+      "name": "I2C Pull-Ups State Read",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 3.0994415283203125e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:27:24.136333"
+    },
+    {
+      "test_id": "TC-OBC-008",
+      "name": "I2C Pull-Ups Set and Verify",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.0531158447265625e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:27:24.136357"
+    },
+    {
+      "test_id": "TC-OBC-009",
+      "name": "MAC Address Read",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 5.245208740234375e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:27:24.136377"
+    },
+    {
+      "test_id": "TC-OBC-010",
+      "name": "No Fault Counters After Boot",
+      "status": "ERROR",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.86102294921875e-06,
+      "details": "IndexError: bytearray index out of range",
+      "timestamp": "2026-06-06T15:27:24.136397"
+    }
+  ]
+}

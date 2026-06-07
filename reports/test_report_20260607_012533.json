@@ -1,0 +1,271 @@
+{
+  "session_info": {
+    "operator": "Mock Dry-Run",
+    "clean_room_id": "",
+    "session_id": "20260607_012522",
+    "firmware_version": "4.1",
+    "connection_type": "mock",
+    "suites": "vibration, tvac"
+  },
+  "start_time": "2026-06-07T01:25:22.048901",
+  "end_time": "2026-06-07T01:25:33.081574",
+  "summary": {
+    "total": 25,
+    "passed": 25,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "results": [
+    {
+      "test_id": "TC-VIB-001",
+      "name": "Pre-Test GPO Pins All Inactive",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.0001010894775390625,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:22.049607"
+    },
+    {
+      "test_id": "TC-VIB-002",
+      "name": "Pre-Test State Snapshot Capture",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.00044798851013183594,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:22.050093"
+    },
+    {
+      "test_id": "TC-VIB-003",
+      "name": "Pre-Test Communication Stability",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.00012111663818359375,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:22.050247"
+    },
+    {
+      "test_id": "TC-VIB-004",
+      "name": "Pre-Test No Existing Faults",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.47955322265625e-05,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:22.050303"
+    },
+    {
+      "test_id": "TC-VIB-005",
+      "name": "Post-Test State Snapshot Capture",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.0003142356872558594,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:22.050647"
+    },
+    {
+      "test_id": "TC-VIB-006",
+      "name": "Post-Test Boot Count Comparison",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 1.811981201171875e-05,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:22.050695"
+    },
+    {
+      "test_id": "TC-VIB-007",
+      "name": "Post-Test GPO State Comparison",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 1.7881393432617188e-05,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:22.050742"
+    },
+    {
+      "test_id": "TC-VIB-008",
+      "name": "Post-Test Uptime Continuity",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 1.52587890625e-05,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:22.050785"
+    },
+    {
+      "test_id": "TC-VIB-009",
+      "name": "Post-Test No New Faults",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 1.4066696166992188e-05,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:22.050826"
+    },
+    {
+      "test_id": "TC-VIB-010",
+      "name": "Post-Test Communication Stability",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.00011610984802246094,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:22.050969"
+    },
+    {
+      "test_id": "TC-VIB-011",
+      "name": "Cold Boot After Vibration",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 1.0028190612792969,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:23.053838"
+    },
+    {
+      "test_id": "TC-VIB-012",
+      "name": "Post Cold-Boot Full Functional",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.0005581378936767578,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:23.054541"
+    },
+    {
+      "test_id": "TC-TVAC-001",
+      "name": "Pre-TVAC State Snapshot",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.0012018680572509766,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:23.056144"
+    },
+    {
+      "test_id": "TC-TVAC-002",
+      "name": "Pre-TVAC Communication Baseline",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.0005102157592773438,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:23.056723"
+    },
+    {
+      "test_id": "TC-TVAC-003",
+      "name": "Pre-TVAC ConOps Verification",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.0003552436828613281,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:23.057147"
+    },
+    {
+      "test_id": "TC-TVAC-004",
+      "name": "Pre-TVAC Telemetry Check",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.0007238388061523,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:25.057936"
+    },
+    {
+      "test_id": "TC-TVAC-005",
+      "name": "Hot Temperature Functional Test",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.0007193088531494,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:27.058745"
+    },
+    {
+      "test_id": "TC-TVAC-006",
+      "name": "Cold Temperature Functional Test",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.00573992729187,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:29.064660"
+    },
+    {
+      "test_id": "TC-TVAC-007",
+      "name": "Switch-On at Min Temperature",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 1.0053727626800537,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:30.070236"
+    },
+    {
+      "test_id": "TC-TVAC-008",
+      "name": "Switch-On at Max Temperature",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 1.0028090476989746,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:31.073176"
+    },
+    {
+      "test_id": "TC-TVAC-009",
+      "name": "Post-TVAC State Snapshot",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.0006389617919921875,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:31.074592"
+    },
+    {
+      "test_id": "TC-TVAC-010",
+      "name": "Post-TVAC No New Faults",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 4.696846008300781e-05,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:31.074683"
+    },
+    {
+      "test_id": "TC-TVAC-011",
+      "name": "Post-TVAC GPO Comparison",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.0003418922424316406,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:31.075058"
+    },
+    {
+      "test_id": "TC-TVAC-012",
+      "name": "Post-TVAC Communication Stress",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 0.00024509429931640625,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:31.075343"
+    },
+    {
+      "test_id": "TC-TVAC-013",
+      "name": "Post-TVAC Full Subsystem Verification",
+      "status": "PASS",
+      "expected": "",
+      "actual": "",
+      "duration_sec": 2.0055418014526367,
+      "details": "",
+      "timestamp": "2026-06-07T01:25:33.080924"
+    }
+  ]
+}

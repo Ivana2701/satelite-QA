@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Satellite I&Q Test Report</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .header { background: #2c3e50; color: white; padding: 20px; border-radius: 5px; }
+        .summary { display: flex; gap: 20px; margin: 20px 0; }
+        .summary-card { background: white; padding: 15px 25px; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); text-align: center; }
+        .summary-card h2 { margin: 0; font-size: 2em; }
+        .summary-card p { margin: 5px 0 0; color: #666; }
+        .pass { color: #27ae60; }
+        .fail { color: #e74c3c; }
+        .info-table { background: white; padding: 15px; border-radius: 5px; margin-bottom: 20px; }
+        .info-table td { padding: 4px 12px; }
+        table.results { width: 100%; border-collapse: collapse; background: white; border-radius: 5px; overflow: hidden; }
+        table.results th { background: #34495e; color: white; padding: 10px; text-align: left; }
+        table.results td { padding: 8px 10px; border-bottom: 1px solid #eee; font-size: 0.9em; }
+        table.results tr:hover { background: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Satellite Integration & Qualification - Test Report</h1>
+        <p>Generated: 2026-06-07 02:02:53</p>
+    </div>
+
+    <div class="summary">
+        <div class="summary-card"><h2>35</h2><p>Total Tests</p></div>
+        <div class="summary-card"><h2 class="pass">35</h2><p>Passed</p></div>
+        <div class="summary-card"><h2 class="fail">0</h2><p>Failed</p></div>
+        <div class="summary-card"><h2>0</h2><p>Errors</p></div>
+        <div class="summary-card"><h2>0</h2><p>Skipped</p></div>
+        <div class="summary-card"><h2>14.0s</h2><p>Duration</p></div>
+    </div>
+
+    <div class="info-table">
+        <h3>Session Information</h3>
+        <table>
+            <tr><td><b>Operator:</b></td><td></td></tr>
+            <tr><td><b>Clean Room ID:</b></td><td></td></tr>
+            <tr><td><b>Session ID:</b></td><td>20260607_020239</td></tr>
+            <tr><td><b>OBC FW Version:</b></td><td>4.1</td></tr>
+            <tr><td><b>Connection:</b></td><td>mock</td></tr>
+        </table>
+    </div>
+
+    <h3>Test Results</h3>
+    <table class="results">
+        <thead>
+            <tr>
+                <th>Test ID</th>
+                <th>Test Name</th>
+                <th>Status</th>
+                <th>Expected</th>
+                <th>Actual</th>
+                <th>Duration</th>
+                <th>Details</th>
+                <th>Timestamp</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>TC-OBC-001</td>
+                <td>OBC Uptime Verification</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:39.639792</td>
+            </tr>
+            <tr>
+                <td>TC-OBC-002</td>
+                <td>Uptime Monotonicity Check</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>3.01s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.645066</td>
+            </tr>
+            <tr>
+                <td>TC-OBC-003</td>
+                <td>Reset Counters Read</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.645339</td>
+            </tr>
+            <tr>
+                <td>TC-OBC-004</td>
+                <td>Clear All Reset Counters</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.645444</td>
+            </tr>
+            <tr>
+                <td>TC-OBC-005</td>
+                <td>GPO Ports Read</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.645541</td>
+            </tr>
+            <tr>
+                <td>TC-OBC-006</td>
+                <td>GPO Port Set and Verify</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.645707</td>
+            </tr>
+            <tr>
+                <td>TC-OBC-007</td>
+                <td>I2C Pull-Ups State Read</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.645798</td>
+            </tr>
+            <tr>
+                <td>TC-OBC-008</td>
+                <td>I2C Pull-Ups Set and Verify</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.645886</td>
+            </tr>
+            <tr>
+                <td>TC-OBC-009</td>
+                <td>MAC Address Read</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.645949</td>
+            </tr>
+            <tr>
+                <td>TC-OBC-010</td>
+                <td>No Fault Counters After Boot</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.646002</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-001</td>
+                <td>Pre-Test GPO Pins All Inactive</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.646294</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-002</td>
+                <td>Pre-Test State Snapshot Capture</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.647862</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-003</td>
+                <td>Pre-Test Communication Stability</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.648030</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-004</td>
+                <td>Pre-Test No Existing Faults</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.648082</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-005</td>
+                <td>Post-Test State Snapshot Capture</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.648523</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-006</td>
+                <td>Post-Test Boot Count Comparison</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.648567</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-007</td>
+                <td>Post-Test GPO State Comparison</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.648611</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-008</td>
+                <td>Post-Test Uptime Continuity</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.648650</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-009</td>
+                <td>Post-Test No New Faults</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.648686</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-010</td>
+                <td>Post-Test Communication Stability</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:42.648843</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-011</td>
+                <td>Cold Boot After Vibration</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>1.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:43.650417</td>
+            </tr>
+            <tr>
+                <td>TC-VIB-012</td>
+                <td>Post Cold-Boot Full Functional</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:43.650752</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-001</td>
+                <td>Pre-TVAC State Snapshot</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:43.651771</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-002</td>
+                <td>Pre-TVAC Communication Baseline</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:43.652109</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-003</td>
+                <td>Pre-TVAC ConOps Verification</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:43.652295</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-004</td>
+                <td>Pre-TVAC Telemetry Check</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>2.01s</td>
+                <td></td>
+                <td>2026-06-07T02:02:45.657682</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-005</td>
+                <td>Hot Temperature Functional Test</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>2.01s</td>
+                <td></td>
+                <td>2026-06-07T02:02:47.663436</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-006</td>
+                <td>Cold Temperature Functional Test</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>2.01s</td>
+                <td></td>
+                <td>2026-06-07T02:02:49.669089</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-007</td>
+                <td>Switch-On at Min Temperature</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>1.01s</td>
+                <td></td>
+                <td>2026-06-07T02:02:50.674420</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-008</td>
+                <td>Switch-On at Max Temperature</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>1.01s</td>
+                <td></td>
+                <td>2026-06-07T02:02:51.679820</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-009</td>
+                <td>Post-TVAC State Snapshot</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:51.680979</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-010</td>
+                <td>Post-TVAC No New Faults</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:51.681068</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-011</td>
+                <td>Post-TVAC GPO Comparison</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:51.681118</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-012</td>
+                <td>Post-TVAC Communication Stress</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>0.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:51.681418</td>
+            </tr>
+            <tr>
+                <td>TC-TVAC-013</td>
+                <td>Post-TVAC Full Subsystem Verification</td>
+                <td style="color: #27ae60; font-weight: bold;">PASS</td>
+                <td></td>
+                <td></td>
+                <td>2.00s</td>
+                <td></td>
+                <td>2026-06-07T02:02:53.683799</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

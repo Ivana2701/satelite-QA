@@ -1,0 +1,67 @@
+# =============================================================================
+# Satellite Integration & Qualification - Тестова конфигурация
+# =============================================================================
+# Този файл се попълва ПРЕДИ стартиране на тестовете в clean room-а.
+# Всички стойности тук определят как test suite-ът комуникира с OBC-то
+# и какви параметри се използват за валидация.
+
+# --- Настройки за връзка с OBC ---
+# type: serial (UART) | tcp (мрежова) | mock (симулация без хардуер)
+connection:
+  type: serial
+  serial_port: /dev/ttyUSB0      # Сериен порт на GSE компютъра
+  baudrate: 115200                # Скорост на UART комуникацията
+  timeout_sec: 5                  # Максимално време за чакане на отговор [s]
+  tcp_host: 192.168.1.10         # IP адрес при TCP връзка
+  tcp_port: 8899                  # TCP порт
+
+# --- OBC хардуерни параметри ---
+obc:
+  mac_address: 1                  # MAC адрес на OBC в мрежата
+  firmware_version: "4.1"         # Версия на OBC firmware (за отчета)
+  protocol_id: 14                 # FP Protocol ID на OBC интерфейса
+
+# --- Protocol ID-та на подсистемите (от FIDL дефинициите) ---
+conops:
+  protocol_id: 16                 # ConOps интерфейс
+
+telemetry:
+  protocol_id: 258                # 0x102 - Telemetry интерфейс
+
+beacons:
+  protocol_id: 257                # 0x101 - Beacons интерфейс
+
+# --- Параметри за тестовете ---
+test_parameters:
+  uptime_tolerance_sec: 5         # Допустимо отклонение при проверка на uptime [s]
+  power_on_wait_sec: 10           # Изчакване след включване на OBC [s]
+  mission_mode_timeout_ms: 60000  # Timeout за mission mode тест [ms]
+  telemetry_collection_sec: 10    # Време за събиране на телеметрия [s]
+  conops_safe_vbatt_mv: 6800      # Тестова стойност за VBATT_SAFE праг [mV]
+  conops_safe_tbatt_lower_c: -10  # Долна температурна граница за SAFE [°C]
+  conops_safe_tbatt_upper_c: 60   # Горна температурна граница за SAFE [°C]
+
+# --- Настройки за отчети ---
+# Попълнете преди всяка тестова сесия в clean room-а!
+reporting:
+  output_dir: reports             # Директория за HTML/JSON отчети
+  format: html                    # Формат: html | json
+  operator: ""                    # Име на оператора (задължително за clean room)
+  clean_room_id: ""               # Идентификатор на clean room-а
+  session_id: ""                  # ID на тестовата сесия (авто-генерира се ако е празно)
+
+# --- Тестово оборудване (изисквано от Environmental Test Procedure, Sec. 1.3) ---
+# Попълнете списъка с оборудване и дати на калибровка ПРЕДИ теста!
+test_equipment:
+  - name: ""                      # Напр. "Vibration Shaker Model XYZ"
+    serial_number: ""
+    calibration_date: ""          # Дата на последна калибровка (YYYY-MM-DD)
+    calibration_due: ""           # Дата на следваща калибровка
+  - name: ""                      # Напр. "Accelerometer PCB 352C22"
+    serial_number: ""
+    calibration_date: ""
+    calibration_due: ""
+  - name: ""                      # Напр. "TVAC Chamber Model ABC"
+    serial_number: ""
+    calibration_date: ""
+    calibration_due: ""
